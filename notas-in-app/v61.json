@@ -1,0 +1,12 @@
+{
+ "versao": "v61",
+ "versionCode": 15,
+ "notas": {
+  "pt": "Atualizámos a política de privacidade.\nSegurança: as ligações para a app já não podem trazer definições de outra pessoa.",
+  "en": "We updated the privacy policy.\nSecurity: links to the app can no longer bring in someone else's settings.",
+  "de": "Wir haben die Datenschutzerklärung aktualisiert.\nSicherheit: Links zur App können keine fremden Einstellungen mehr mitbringen.",
+  "fr": "Nous avons mis à jour la politique de confidentialité.\nSécurité : les liens vers l'app ne peuvent plus apporter les réglages de quelqu'un d'autre.",
+  "es": "Hemos actualizado la política de privacidad.\nSeguridad: los enlaces a la app ya no pueden traer los ajustes de otra persona.",
+  "nl": "We hebben het privacybeleid bijgewerkt.\nVeiligheid: links naar de app kunnen geen instellingen van iemand anders meer meebrengen."
+ }
+}

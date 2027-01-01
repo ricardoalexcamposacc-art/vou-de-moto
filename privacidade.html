@@ -8,10 +8,6 @@
 <title>Política de Privacidade — Levante</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <style>
-/* O Inter vem DE CASA, como na app. Esta página declara quem a app contacta —
-   e estava ela própria a mandar o IP de quem a lê para o Google, com o Google
-   Fonts já fora da lista dos declarados. A página que promete não contactar
-   terceiros não pode contactar um terceiro para se desenhar. */
 @font-face{font-family:Inter;font-style:normal;font-weight:400 800;font-display:swap;
   src:url("inter-latin.woff2") format("woff2");
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -41,7 +37,6 @@ header b{font-size:19px;font-weight:800;letter-spacing:-.02em;display:block}
 header span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
 h1{font-size:27px;line-height:1.2;letter-spacing:-.03em;margin:0 0 6px}
 .upd{color:var(--muted);font-size:13.5px;margin:0 0 10px}
-/* dd-252 g: a barra de línguas — as irmãs traduzidas vivem ao lado */
 .langs{font-size:13px;color:var(--muted);margin:0 0 26px;letter-spacing:.04em}
 .langs b{color:var(--ink)}
 .langs a{font-weight:600;text-decoration:none}
@@ -54,7 +49,7 @@ strong{color:var(--ink)}
 .hi{background:linear-gradient(135deg,rgba(12,163,12,.14),transparent);border:1px solid rgba(12,163,12,.35);
   border-radius:14px;padding:16px 18px 4px;margin-bottom:18px}
 .hi p{color:var(--ink)}
-ul{margin:0 0 14px;padding-left:20px;color:var(--ink2)}
+ul,ol{margin:0 0 14px;padding-left:20px;color:var(--ink2)}
 li{margin-bottom:7px}
 a{color:var(--accent)}
 footer{margin-top:26px;font-size:13.5px;color:var(--muted);text-align:center}
@@ -77,83 +72,135 @@ footer a{font-weight:600}
   </header>
 
   <h1>Política de Privacidade</h1>
-  <p class="upd">Última atualização: 16 de agosto de 2026</p>
+  <p class="upd">Última atualização: 1 de janeiro de 2027</p>
   <nav class="langs" aria-label="Língua"><b>PT</b> · <a href="./privacidade.en.html">EN</a> · <a href="./privacidade.es.html">ES</a> · <a href="./privacidade.fr.html">FR</a> · <a href="./privacidade.nl.html">NL</a> · <a href="./privacidade.de.html">DE</a></nav>
 
   <div class="hi">
-    <!-- O resumo dizia "não recolhe nada sobre ti" e "a tua localização nunca é
-       guardada por nós" — e a secção dos Serviços de terceiros, mais abaixo,
-       dizia o contrário na mesma página. A localização vai ao Open-Meteo, o
-       destino e o texto das pesquisas vão ao Geoapify. O resumo é o que as
-       pessoas leem; era ali que a página mentia. Terceiro sítio da mesma
-       família, depois do rodapé da app e da descrição do manifest. -->
-    <p><strong>Resumo em três linhas:</strong> sem contas, sem registos, sem rastreio — não sabemos quem és e não temos servidor nenhum. A tua localização e o teu destino <strong>são enviados</strong> aos serviços de meteorologia e de rotas, porque sem isso não há resposta possível; vão sem nome, sem conta e sem identificador, e nada fica guardado por nós. Cada envio serve <strong>apenas para responder àquele pedido</strong> — não guardamos histórico de onde estiveste nem para onde foste, porque não temos onde o guardar. É esta a mesma coisa que a nossa ficha na Play declara à Google: localização enviada, uso efémero, sem retenção nossa. As tuas rotas, favoritos e definições ficam no armazenamento do teu próprio dispositivo.</p>
+    <p><strong>Não precisas de criar uma conta</strong> na Levante. Consoante as funções que utilizas, a app <strong>envia</strong> a localização, as pesquisas e os pontos das rotas aos serviços descritos nesta página. Na app Levante da Google Play, algumas funções passam pelos nossos servidores, alojados na Cloudflare. Não guardamos nos nossos servidores um histórico dos teus percursos. As rotas, os favoritos, o histórico e as definições são guardados <strong>no teu dispositivo</strong>.</p>
   </div>
 
   <div class="card">
     <h2>Quem somos</h2>
     <p>A aplicação <strong>Levante</strong> é um projeto independente que ajuda motociclistas a decidir se devem sair de mota, mostrando a meteorologia prevista ao longo do trajeto à hora a que vais passar em cada ponto.</p>
-    <!-- dd-98 §1 / dd-100: o domínio existe (getlevante.com) e o
-       reencaminhamento foi TESTADO ida e volta ANTES desta troca
-       entrar — a regra era essa: um endereço institucional que ressalta numa
-       página de privacidade é pior do que a conta pessoal que cá estava.
-       O endereço é o público; o mecanismo por trás (reencaminhamento hoje,
-       caixa própria talvez amanhã — dd-100 §2) pode mudar sem esta página
-       mudar. -->
+    <p>Esta política vale para a app Levante da Google Play e para a aplicação em getlevante.com. O que só acontece numa delas está assinalado.</p>
     <p>Para qualquer questão sobre privacidade podes contactar: <a href="mailto:info@getlevante.com">info@getlevante.com</a>.</p>
+    <p>Se nos escreveres sobre uma parceria, guardamos o teu email e a conversa só para te responder e, se houver acordo, para te pagar e cumprir as obrigações fiscais.</p>
+    <p>Se nos escreveres por outro motivo, guardamos o teu email e a mensagem só para tratar do assunto. Apagamos a correspondência 12 meses após a última mensagem, salvo quando a lei ou a defesa de direitos exigir a sua conservação por mais tempo. O relatório de diagnóstico que a app junta não leva a tua posição nem moradas.</p>
+
+    <h2>Responsável pelos dados</h2>
+    <p class="responsavel"><strong>Responsável pelo tratamento.</strong> Levante e EasyFix são nomes comerciais de uma empresa em nome individual registada nos Países Baixos. Podes consultar os dados do vendedor na <a href="https://play.google.com/store/apps/details?id=com.getlevante.app">Google Play</a>.</p>
+    <p><strong>Contacto:</strong> <a href="mailto:info@getlevante.com">info@getlevante.com</a>.</p>
+    <p><strong>Para que usamos os dados, e com que fundamento</strong> (artigo 6.º, n.º 1, do RGPD):</p>
+    <ul>
+      <li>Usamos a localização do telemóvel com o teu consentimento para a previsão, a pesquisa, as rotas e o Modo viagem. Podes retirar esse consentimento nas definições do telemóvel, sem afetar a licitude do tratamento anterior (alínea a);</li>
+      <li>as pesquisas, as rotas, a previsão e o Levante Pro, no que é necessário para prestar as funções que pedes: cumprir o contrato contigo, que são os Termos (alínea b);</li>
+      <li>o endereço IP e as contagens de pedidos, para travar abusos e respeitar os limites dos fornecedores: o nosso interesse legítimo em manter o serviço a funcionar (alínea f);</li>
+      <li>os emails: o nosso interesse legítimo em responder a quem nos escreve (alínea f); nas parcerias, o contrato (alínea b) e as obrigações fiscais (alínea c).</li>
+    </ul>
+    <p><strong>Quem os recebe:</strong> a Cloudflare, onde estão os nossos servidores; a Google, que trata das compras; o GitHub, onde está alojado o nosso site; o ntfy.sh, que só nos entrega avisos técnicos sobre o consumo dos serviços, sem dados teus; o fornecedor do nosso email; e os serviços listados em <em>Serviços de terceiros</em>, cada um só com o que lá está escrito.</p>
+    <p><strong>Durante quanto tempo:</strong> o conteúdo dos pedidos não fica nos nossos servidores. Nos restantes servidores, o endereço IP é usado durante um minuto para limitar pedidos. Os totais agregados de consumo dos serviços são conservados até 40 dias. Os emails apagam-se 12 meses após a última mensagem, com as exceções escritas em <em>Quem somos</em>. Os outros serviços seguem os prazos da política de cada um.</p>
+    <p><strong>Fora do Espaço Económico Europeu:</strong> a Cloudflare, a Google, o GitHub e a Amazon são empresas dos Estados Unidos e podem tratar dados fora do Espaço Económico Europeu. Ainda não confirmámos em que países a Open-Meteo, a Photon, a Nominatim, a Overpass, a Geoapify, a OpenFreeMap, a TomTom e o fornecedor do nosso email tratam os dados. Estamos a confirmar as condições aplicáveis às transferências internacionais de dados destes fornecedores. Para mais informações, podes contactar-nos em info@getlevante.com.</p>
+    <p>Dar estes dados é voluntário, mas sem eles não funciona o que precisa deles. Não tomamos decisões exclusivamente automatizadas que produzam efeitos jurídicos sobre ti ou te afetem de forma igualmente significativa. O que podes pedir está em <em>Os teus direitos</em>.</p>
 
     <h2>Que dados recolhemos</h2>
-    <p><strong>Nós não recolhemos nenhum.</strong> Não existe registo, não existe conta de utilizador, não existe base de dados nossa e não existe qualquer sistema de análise ou publicidade dentro da aplicação. Não sabemos quem és, quantas vezes usas a app, nem para onde vais. O que sai do teu dispositivo vai diretamente para os serviços listados em <em>Serviços de terceiros</em>, e não passa por nós.</p>
+    <p>Consoante as funções que utilizas, a app pode enviar os seguintes dados para fora do teu dispositivo.</p>
+    <ul>
+      <li><strong>a localização</strong>, aproximada ou exata, conforme a autorização que deres: para a meteorologia, os nomes dos sítios, as rotas, os radares e o Modo Viagem. Sem ela, escreves a cidade na pesquisa e vês a previsão na mesma;</li>
+      <li><strong>o que escreves na pesquisa</strong>: para encontrar sítios e moradas;</li>
+      <li><strong>a compra do Levante Pro</strong>, só na app da Google Play e só se subscreveres: o código da compra, para confirmar a subscrição.</li>
+    </ul>
+    <p>A localização e as pesquisas são partilhadas com os serviços listados em <em>Serviços de terceiros</em>, que as podem guardar durante o prazo da política de cada um. O código da compra só vai ao nosso servidor e à Google. Tudo vai cifrado pelo caminho (HTTPS).</p>
+    <p>Na app Levante da Google Play, os <strong>pedidos relacionados com o Pro</strong> passam pelos nossos servidores. Nas versões mais recentes, algumas pesquisas, consultas de moradas e pedidos de rota também passam por eles. A partir da versão v95, os pedidos de previsão do tempo também passam por eles. Outros pedidos seguem diretamente para os <em>serviços identificados nesta política</em>.</p>
 
     <h2>Localização</h2>
-    <p>A aplicação pede acesso à tua localização para poder fazer aquilo a que se propõe: dizer-te o tempo onde estás e ao longo do caminho. A localização é obtida pelo teu dispositivo e usada dentro da aplicação.</p>
-    <p>Para obter as previsões, as <strong>coordenadas dos pontos consultados</strong> são enviadas aos serviços de meteorologia e de mapas descritos abaixo, porque sem isso não é tecnicamente possível saber que tempo faz nesse sítio. Essas coordenadas não seguem acompanhadas de qualquer identificador teu — não vai nome, não vai conta, não vai identificador de dispositivo.</p>
-    <!-- Dizia "mesmo com o ecrã bloqueado". É falso, e é a mesma família: com o
-       ecrã apagado ou o browser minimizado o telemóvel suspende a página e nada
-       corre. Foi o que passámos o dia a estabelecer com a Sentinela. -->
-    <p>Durante o Modo Viagem, a localização é acompanhada de forma contínua enquanto a aplicação está aberta e no ecrã, para te avisar de chuva, vento e perigos à frente. Se minimizares o browser ou apagares o ecrã, o telemóvel suspende a aplicação e o acompanhamento para. Termina quando terminas a viagem.</p>
+    <p>A Levante usa a tua localização para a previsão do tempo, a pesquisa de locais, o cálculo de rotas e o Modo viagem. A localização é obtida pelo teu dispositivo e usada dentro da aplicação.</p>
+    <p>Para obter as previsões, as <strong>coordenadas dos pontos consultados</strong> são enviadas aos serviços de meteorologia e de mapas descritos abaixo, porque sem isso não é tecnicamente possível saber que tempo faz nesse sítio. A app não junta o teu nome, uma conta Levante nem um identificador do dispositivo a essas coordenadas. Os serviços podem receber o teu endereço IP e outros dados técnicos da ligação.</p>
+    <p><strong>Quando a posição sai sem tu tocares em nada:</strong></p>
+    <ul>
+      <li>ao abrires a app, para a previsão, a chuva dos últimos dias e o nome do sítio onde estás; com o Pro, também para contar os modelos;</li>
+      <li>com a Sentinela meteorológica ligada e a app no ecrã, no máximo de dois em dois minutos e meio, para a previsão;</li>
+      <li>em viagem, quando a app recalcula a rota;</li>
+      <li>Até à versão v91 da app Levante da Google Play, com a opção «A moto cá fora» ligada, a app pode enviar automaticamente a tua localização à Photon e à Nominatim quando deteta uma paragem ou o fim da viagem, para identificar se o local é um alojamento. Se for, consulta a previsão desse local. A opção vem ligada e pode ser desligada nas Definições.</li>
+    </ul>
+    <p>Durante o Modo Viagem, a localização é acompanhada de forma contínua enquanto a aplicação está aberta e no ecrã, para te avisar de chuva, vento e perigos à frente. Se minimizares a app ou apagares o ecrã, o telemóvel suspende a aplicação e o acompanhamento para. Termina quando terminas a viagem.</p>
 
     <h2>Microfone e voz</h2>
-    <!-- dd-247 §3: a política não falava do botão de ditado. Medido (16/08):
-         o código usa só a Web Speech API e recebe o TEXTO reconhecido — nunca
-         vê nem guarda áudio (zero getUserMedia/MediaRecorder); o pacote
-         Android não pede a permissão de microfone. O motor de reconhecimento
-         é do browser/sistema, e isso diz-se — no Chrome pode passar pela
-         nuvem da Google, e essa etapa não é nossa. -->
     <p>Os campos de pesquisa têm um botão de ditado. Quando o usas, o reconhecimento de voz é feito pelo <strong>motor do teu browser ou do teu sistema</strong> — a aplicação recebe apenas o texto reconhecido e <strong>nunca vê nem guarda o áudio</strong>. Conforme o browser, esse motor pode enviar o áudio aos servidores do próprio fabricante do browser para o transcrever; essa etapa pertence ao browser e está coberta pela política dele. A aplicação Android não pede a permissão de microfone — sem ela não há captação de áudio possível. Se o telemóvel não tiver reconhecimento de voz, o botão do microfone não aparece.</p>
+    <p>Quando a app fala, nos avisos e nas manobras, usa o <strong>motor de voz do teu telemóvel ou do teu browser</strong>, que recebe o texto a dizer, com nomes de ruas e de sítios. Dependendo da voz instalada, o motor pode enviar esse texto para os servidores do respetivo fornecedor. Consulta a política de privacidade desse fornecedor para saber como o trata.</p>
 
     <h2>O que fica guardado no teu dispositivo</h2>
-    <p>A aplicação guarda no armazenamento local do teu próprio telemóvel ou computador: a tua localização de referência, os locais e rotas que escolheste guardar, as viagens que agendaste, o teu perfil de decisão, o idioma, as unidades, o tema e o mapa descarregado para funcionar sem internet.</p>
-    <p>Estes dados <strong>nunca saem do teu dispositivo</strong> e não nos são acessíveis. Podes apagá-los a qualquer momento limpando os dados da aplicação ou do site nas definições do teu navegador ou sistema.</p>
-    <!-- Promessa por omissão: descrever "limpar o browser" como A forma de apagar
-         dá a entender que é a única, quando o mais provável é o browser apagar
-         sozinho. Sem contas ganha-se privacidade e perde-se durabilidade, e isso
-         tem de ser dito, não escondido. -->
-    <p>Como não há contas, também <strong>não há cópia nossa</strong>: se apagares os dados do browser, desinstalares ou trocares de telemóvel, perdes o que está guardado. O teu navegador também os pode apagar sozinho se ficar sem espaço, ou — no iPhone, com a aplicação não instalada no ecrã principal — ao fim de sete dias sem a abrires. Instala a aplicação no ecrã principal para reduzir os dois riscos.</p>
+    <p>A aplicação guarda no armazenamento local do teu próprio telemóvel ou computador:</p>
+    <ul>
+      <li>a tua casa e a última localização de referência;</li>
+      <li>Os nomes dos sítios onde a app te localizou, até 40, usados durante 7 dias, e o país de cada zona de cerca de 1 km consultada pela app, até 400 zonas, sem prazo automático de eliminação.</li>
+      <li>os locais e rotas que escolheste guardar, os últimos 25 sítios que procuraste e as viagens que agendaste;</li>
+      <li>as últimas 50 viagens feitas (origem, destino, datas, quilómetros e chuva), os totais por mês e a viagem a meio, para a poderes retomar;</li>
+      <li>até 600 pesquisas e as respostas delas, com o texto e a posição de onde procuraste. Não têm prazo, e limpar os recentes não as apaga: saem quando limpas os dados da app ou do site;</li>
+      <li>o teu perfil de decisão, o idioma, as unidades, o tema e as outras definições;</li>
+      <li>se tiveres o Levante Pro, o estado da subscrição (plano e data) e as paragens das últimas 10 rotas em que as pediste;</li>
+      <li>o mapa descarregado para funcionar sem internet.</li>
+      <li>A partir da versão v92, a última previsão recebida, com o nome do sítio, as coordenadas pedidas e a hora do pedido, e os avisos de nível Risco ou Perigo recebidos depois para o mesmo sítio, com a hora de receção. Se não conseguir obter uma nova previsão, a app pode mostrar estes dados até 24 horas após o pedido original. Uma nova previsão substitui estes dados. Passado esse prazo, a app apaga-os quando voltares a abri-la.</li>
+    </ul>
+    <p>Não temos acesso à cópia destes dados guardada no teu dispositivo. Na aplicação Android da Google Play, se tiveres a cópia de segurança da Google ligada, o próprio Android guarda uma cópia deles na tua conta Google, <strong>cifrada com o bloqueio do teu ecrã</strong> — nós não a vemos, e sem bloqueio de ecrã a aplicação não a deixa ir para a nuvem. A cópia de segurança pode incluir os dados desta lista, exceto o mapa descarregado e, a partir da versão v92, a última previsão recebida e os perigos guardados com ela. Podes apagá-los a qualquer momento limpando os dados da aplicação ou do site nas definições do teu navegador ou sistema.</p>
+    <p>A Levante <strong>não guarda uma cópia de segurança</strong> destes dados. Na aplicação Android da Google Play, quando trocas de telemóvel ou reinstalas a aplicação, a cópia de segurança da Google pode repor os teus sítios, rotas e definições, se estiver ligada e existir uma cópia disponível que os inclua. No navegador, se apagares os dados, desinstalares ou trocares de telemóvel, perdes o que está guardado. O teu navegador também os pode apagar sozinho se ficar sem espaço, ou — no iPhone, com a aplicação não instalada no ecrã principal — ao fim de sete dias sem a abrires. Instala a aplicação no ecrã principal para reduzir os dois riscos.</p>
+    <p>Se usares o código ou o link de um criador de conteúdo, a app guarda esse código no teu telemóvel para escolher a oferta certa da Google Play. Não o envia para nós. Apaga-se se tirares o código.</p>
+    <p>Para reconhecer esse link, a app Levante da Google Play lê uma vez, depois de instalada, a origem da instalação que a própria Google Play lhe indica. Só guarda o código, se houver um, e não envia esse código aos nossos servidores.</p>
 
     <h2>Serviços de terceiros</h2>
     <p>Para funcionar, a aplicação comunica com serviços externos. Cada um deles recebe apenas o mínimo necessário — tipicamente coordenadas geográficas ou o texto de uma pesquisa — e tem a sua própria política de privacidade:</p>
     <ul>
-      <li><strong>Open-Meteo</strong> — previsões meteorológicas</li>
+      <li><strong>Open-Meteo</strong> — previsões meteorológicas; recebe as coordenadas do sítio onde estás, da rota, do destino das viagens planeadas e dos sítios guardados (estes vão todos juntos quando abres a lista deles). A partir da versão v95, os pedidos de previsão passam por um servidor nosso na Cloudflare. Para limitar os pedidos, o nosso servidor usa um identificador temporário calculado a partir do teu IP. Esse identificador muda diariamente. Os contadores não guardam o teu IP nem as coordenadas.</li>
       <li><strong>OpenStreetMap</strong> — dados de mapa</li>
-      <li><strong>Photon</strong> e <strong>Nominatim</strong> — pesquisa de locais e moradas</li>
-      <li><strong>Overpass</strong> — pontos de interesse e radares fixos</li>
-      <li><strong>Geoapify</strong> — rotas, pesquisa de sítios e moradas</li>
-      <li><strong>OpenFreeMap</strong> — os tiles (vetoriais) do fundo do mapa, pedidos quando abres o mapa; a biblioteca, o estilo, os tipos de letra e os símbolos do mapa vêm connosco, da nossa origem</li>
+      <li><strong>Photon</strong> e <strong>Nominatim</strong> — pesquisa de locais e moradas. Recebem o texto de algumas pesquisas e a posição de onde procuras, para pôr o perto primeiro, e as coordenadas dos locais cujo nome a app procura.</li>
+      <li><strong>Overpass</strong> — pontos de interesse e radares fixos. Recebe o desenho da rota inteira de cada vez que a app calcula uma, para procurar os radares, e pode receber também a tua posição quando procuras um tipo de local.</li>
+      <li><strong>Geoapify</strong> — rotas, pesquisa de sítios e moradas. Recebe o texto das pesquisas, a posição de onde procuras, os pontos da rota e as coordenadas dos locais cujo nome a app procura. Até à versão v88 da app Levante da Google Play, e em getlevante.com, estes pedidos seguem diretamente para a Geoapify. A partir da versão v90, passam pelo nosso servidor. Os pedidos específicos do Pro que passam pelo nosso servidor estão descritos abaixo.</li>
+      <li><strong>OpenFreeMap</strong> — os tiles (vetoriais) do fundo do mapa, pedidos quando abres o mapa e, ao iniciares uma viagem, os da zona da rota, para o mapa funcionar sem internet; a biblioteca, o estilo, os tipos de letra e os símbolos do mapa vêm connosco, da nossa origem</li>
+      <li><strong>AWS</strong> (Amazon Web Services, Terrain Tiles) — imagens do relevo. Até à versão v91 da app Levante da Google Play, quando escolhes «Relevo» nas camadas do mapa, a app pede à AWS as quadrículas necessárias para apresentar essa zona.</li>
+      <li><strong>Google Play</strong> — na app Android, a instalação, as atualizações, a compra e a avaliação são tratadas pela própria loja, com a tua conta Google</li>
+      <li><strong>GitHub</strong>, onde está alojado o nosso site — a app instalada pela Google Play verifica normalmente de seis em seis horas se há uma versão nova. O GitHub recebe o endereço IP e regista-o para fins de segurança.</li>
     </ul>
-    <p>Estes serviços podem, à semelhança de qualquer servidor da internet, registar o endereço IP de quem os contacta. Não temos controlo sobre esses registos.</p>
+    <p>Estes serviços podem, à semelhança de qualquer servidor da internet, registar o endereço IP e, quando disponíveis, informações sobre o aparelho, o sistema operativo e o navegador. Não temos controlo sobre esses registos.</p>
+    <p><strong>Outra aplicação de mapas.</strong> A partir da versão v95 da app Levante da Google Play, se escolheres procurar numa aplicação de mapas externa, enviamos-lhe o texto da pesquisa. Se escolheres abrir uma viagem noutra aplicação, enviamos-lhe o destino e, no caso do Google Maps, também a partida e as paragens. O serviço que escolheres trata esse pedido segundo a sua política de privacidade. Só lemos o conteúdo da área de transferência quando tocas em «Colar a morada».</p>
+    <p><strong>Pesquisas, moradas e rotas.</strong> Nas versões mais recentes da app Levante da Google Play, o texto de algumas pesquisas, a posição de onde procuras, os pontos da rota e as coordenadas dos locais cujo nome a app procura passam pelo nosso servidor, alojado na Cloudflare, a caminho da Geoapify. O nosso servidor não guarda o conteúdo destes pedidos. Para limitar abusos e acompanhar o consumo dos serviços, usamos o endereço IP e contagens de pedidos, nos termos e pelos prazos descritos nesta política. Em algumas pesquisas ou se este serviço falhar, a app pode consultar diretamente a Photon, a Nominatim ou a Overpass.</p>
+    <p><strong>Subscrição Levante Pro.</strong> Se subscreveres, a app envia o código da compra da Google Play a um servidor nosso (Cloudflare), que pergunta à Google se a subscrição está ativa e responde à app. O servidor não guarda o código da compra. Podemos manter as contagens técnicas descritas nesta política. O pagamento e o IVA são tratados pela Google Play; não vemos o teu nome, email nem cartão.</p>
+    <p>Se tens o Levante Pro, a app manda também ao nosso servidor um bilhete sem nome, que só diz até quando o Pro vale, e as horas a que passas nos pontos da rota, para contar os modelos. O servidor não guarda o conteúdo do pedido. Os pontos também vão, cada um arredondado a cerca de 1 km. Quando abres o Agora, vai também o sítio que lá está, arredondado a cerca de 1 km.</p>
+    <p>Se tiveres o Levante Pro, o texto que escreves na pesquisa passa também pelo nosso servidor (Cloudflare) a caminho da Geoapify, para juntar mais resultados. O servidor não o guarda nem o regista.</p>
+    <p>Para o melhor dia para partir, a app manda também ao servidor os pontos da rota com as horas de passagem, ou o sítio escolhido, e os limites do perfil que escolheste nas Definições. O servidor não guarda o conteúdo do pedido.</p>
+    <p><strong>Postos e cafés na rota (Levante Pro).</strong> Quando pedes as paragens de uma rota, a app envia ao nosso servidor (Cloudflare) o desenho da rota e o bilhete sem nome que só diz até quando o Pro vale. O servidor pede à Geoapify as paragens que escolheste (postos, cafés e restaurantes, estacionamento de motas, casas de banho) só com o desenho da rota — sem o bilhete e sem o teu endereço IP — e não guarda o conteúdo do pedido. A app volta a usar as mesmas paragens durante 7 dias.</p>
+    <p><strong>Rota com melhor tempo (Levante Pro).</strong> Se tens o Pro e a rota apanha mau tempo, a app procura outra sozinha: envia ao nosso servidor (Cloudflare) a origem, o destino, a hora de partida, o desenho da rota, as zonas de mau tempo a evitar e o bilhete sem nome que só diz até quando o Pro vale. O servidor pede as rotas alternativas à Geoapify só com esses pontos — sem o bilhete e sem o teu endereço IP — e não guarda o conteúdo do pedido.</p>
+    <p><strong>Trânsito na rota (Levante Pro).</strong> Nas versões da app que mostram o trânsito, se tens o Pro e aceitaste os termos da TomTom, a app pede o trânsito da rota que estás a planear. O nosso servidor envia à TomTom os pontos da rota, sem incluir o teu nome nem o código da subscrição. A TomTom devolve os acidentes, cortes e obras. A resposta fica só na memória da app enquanto planeias e apaga-se quando começas a viagem, sais do planeamento ou fechas a app. Durante a viagem, a app não pede nem mostra o trânsito. Contamos os pedidos de trânsito para respeitar os limites do serviço. As regras de contagem e conservação estão descritas nesta política.</p>
+    <p>Nos relatórios mensais de receitas, a Google Play diz-nos quantas subscrições começaram com a oferta de cada criador e quanto renderam. Usamos isso só para pagar ao criador.</p>
 
     <h2>Cookies e rastreio</h2>
-    <p>A aplicação <strong>não usa cookies</strong>, não usa identificadores de publicidade e não faz rastreio entre sites ou entre aplicações. Não partilhamos nem vendemos dados a ninguém, porque não temos dados para partilhar.</p>
+    <p>A aplicação <strong>não usa cookies</strong>, não usa identificadores de publicidade e não faz rastreio entre sites ou entre aplicações. Não vendemos dados a ninguém, e só os enviamos aos serviços descritos nesta página, para o que aqui está escrito.</p>
 
     <h2>Crianças</h2>
     <p>A aplicação destina-se a condutores de motociclo e não se dirige a menores de 13 anos, nem recolhe conscientemente informação sobre eles.</p>
 
     <h2>Os teus direitos</h2>
-    <p>Ao abrigo do Regulamento Geral sobre a Proteção de Dados (RGPD), tens direito a aceder, corrigir e apagar os teus dados pessoais. Como não recolhemos nem armazenamos quaisquer dados pessoais, não há nada para aceder ou apagar do nosso lado — os dados guardados localmente estão inteiramente sob o teu controlo e apagas-os quando quiseres.</p>
+    <p>Ao abrigo do Regulamento Geral sobre a Proteção de Dados (RGPD), podes pedir acesso aos teus dados pessoais, a sua correção ou o seu apagamento. Nos casos previstos na lei, podes também pedir a limitação do tratamento e a portabilidade dos dados ou opor-te ao tratamento. Quando o tratamento se baseia no teu consentimento, podes retirá-lo a qualquer momento. Para exercer estes direitos, escreve-nos através do contacto indicado nesta política. Podes também apresentar uma reclamação à autoridade de proteção de dados competente.</p>
+
+    <h2 id="eliminar">Pedir que se apaguem os teus dados</h2>
+    <p><strong>A Levante não tem contas</strong>, por isso não há conta para apagar. O que podes pedir é que apaguemos os dados que temos sobre ti.</p>
+    <p><strong>Como se pede:</strong></p>
+    <ol>
+      <li>Escreve para <a href="mailto:info@getlevante.com?subject=Apagar%20os%20meus%20dados">info@getlevante.com</a> com o assunto «Apagar os meus dados». Se já nos escreveste, usa de preferência o mesmo endereço de email.</li>
+      <li>Se o pedido disser respeito a uma compra do Levante Pro, indica, se o tiveres, o número da encomenda que aparece no recibo da Google Play e começa por GPA. Ajuda-nos a encontrar a compra. Não envies documentos nem dados do cartão.</li>
+      <li>Respondemos no prazo de um mês. Dizemos-te o que apagámos e o que tivemos de conservar. Se precisarmos de mais tempo nos casos previstos na lei, explicamos-te o motivo dentro desse prazo.</li>
+    </ol>
+    <p><strong>O que temos, e o que acontece a cada coisa:</strong></p>
+    <ul>
+      <li>Os emails que trocaste connosco são apagados, salvo quando a sua conservação for necessária pelos motivos indicados abaixo.</li>
+      <li>A Google Play conserva a encomenda do Levante Pro. O nosso servidor usa o código da compra para verificar a subscrição. Podemos também manter as contagens técnicas descritas nesta política. Para pedir a eliminação dos dados que a Google conserva, contacta a Google.</li>
+      <li>Não guardamos nos nossos servidores um histórico das tuas localizações, pesquisas ou rotas. Os serviços externos que recebem estes pedidos podem conservar dados técnicos segundo as respetivas políticas. Se nos pedires a eliminação de dados, verificamos o que está ao nosso alcance e indicamos-te como contactar os serviços responsáveis, quando necessário.</li>
+    </ul>
+    <p><strong>O que a lei obriga a guardar.</strong> Conservamos, durante os prazos previstos na legislação fiscal aplicável, os documentos contabilísticos necessários, incluindo os relatórios de receitas da Google Play e, nas parcerias, os contratos, as faturas e os registos de pagamento. Podemos também conservar um email durante mais tempo quando for necessário para exercer ou defender um direito.</p>
+    <p><strong>Dados no teu dispositivo.</strong> No Android, abre as definições do telemóvel, escolhe a app Levante, abre o armazenamento e limpa os dados da aplicação. Em getlevante.com, limpa os dados do site nas definições do navegador. Se utilizas a cópia de segurança da Google, alguns dados podem voltar quando reinstalares a app. Consulta as opções de cópia de segurança da Google antes de fazeres alterações, porque podem afetar também outras aplicações.</p>
+    <p>Apagar os dados não cancela a subscrição. Isso faz-se na Google Play.</p>
+    <p class="langs"><b>PT</b> · <a href="./privacidade.en.html#eliminar" hreflang="en">EN</a> · <a href="./privacidade.es.html#eliminar" hreflang="es">ES</a> · <a href="./privacidade.fr.html#eliminar" hreflang="fr">FR</a> · <a href="./privacidade.nl.html#eliminar" hreflang="nl">NL</a> · <a href="./privacidade.de.html#eliminar" hreflang="de">DE</a></p>
 
     <h2>Alterações a esta política</h2>
-    <p>Se esta política mudar — por exemplo, se no futuro forem introduzidas contas ou funcionalidades que exijam um servidor — a data de atualização no topo será alterada e as mudanças serão comunicadas dentro da aplicação antes de entrarem em vigor.</p>
+    <p>Quando esta política mudar, atualizamos a data no topo da página. Se houver alterações importantes na forma como usamos os teus dados, informamos-te antes de entrarem em vigor.</p>
   </div>
 
   <footer>
@@ -166,6 +213,6 @@ try{ var th=localStorage.getItem("levante-theme")||localStorage.getItem("vdm-the
   else if(matchMedia("(prefers-color-scheme: light)").matches) document.documentElement.dataset.theme="light";
 }catch(e){}
 </script>
-  <p class="small muted" id="carimbo">Versão publicada: 2026-11-10-0642-8417f2-521f6512</p>
+  <p class="small muted" id="carimbo">Versão publicada: 2027-01-01-1556-50a7be-ae29a3a7</p>
 </body>
 </html>
